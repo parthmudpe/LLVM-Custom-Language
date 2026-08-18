@@ -7,4 +7,5 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_executable(compiler
     src/main.cpp
+    src/lexer/lexer.cpp
 )
